@@ -79,6 +79,7 @@ Werkzeug: `python3 tools/crypto.py scan`, Buchungen in
 | 22 | Sa, 28.11.2026 | 0 (enge Spannen, Ausbrüche fielen zurück oder waren nach Kosten negativ; Kosten 0,37–0,79 R. Bestes Signal: AVAX Short 2R netto −0,389 / Rückblick +0,165 R um 11:46) | 0,00 $ | 1.011,42 $ |
 | 23 | So, 29.11.2026 | 0 (bis 9:53 kein Ausbruch; später LINK Short und BCH Long, nach Kosten negativ. Bestes Signal: BCH Long 2R netto −0,239 / Rückblick −0,403 R um 11:45) | 0,00 $ | 1.011,42 $ |
 | 24 | Mo, 30.11.2026 | 1 (ETH Short 2R netto +0,033 / Rückblick +0,180 R um 10:00; erst Richtung Ziel bis 1.619,82 $, dann Stop um 12:20 gerissen) | −7,43 $ | 1.003,99 $ |
+| 25 | Di, 01.12.2026 | 0 (alle 8 Coins um 9:50 Long ausgebrochen, BTC/ETH/SOL/LINK später zurückgefallen; nach Kosten überall negativ. Bestes Signal: BCH Long 2R netto −0,129 / Rückblick −0,236 R um 11:45) | 0,00 $ | 1.003,99 $ |
 
 ## Trades
 
