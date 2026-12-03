@@ -1,7 +1,15 @@
 {
   "start": 1000.0,
-  "cash": 1003.99,
-  "positions": [],
+  "cash": 103.99,
+  "positions": [
+    {
+      "symbol": "ETH-USD",
+      "side": "short",
+      "qty": 0.576701,
+      "entry": 1560.6,
+      "time": "09:53"
+    }
+  ],
   "trades": [
     {
       "date": "2026-11-10",
@@ -170,6 +178,15 @@
       "gross": -5.89,
       "costs": 1.53,
       "pnl": -7.43
+    },
+    {
+      "date": "2026-12-03",
+      "time": "09:53",
+      "symbol": "ETH-USD",
+      "side": "sell",
+      "qty": 0.576701,
+      "price": 1560.6,
+      "action": "open short"
     }
   ]
 }
