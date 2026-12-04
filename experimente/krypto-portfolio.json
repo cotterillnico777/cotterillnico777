@@ -1,15 +1,7 @@
 {
   "start": 1000.0,
-  "cash": 481.97,
-  "positions": [
-    {
-      "symbol": "AVAX-USD",
-      "side": "short",
-      "qty": 85.638361,
-      "entry": 5.99,
-      "time": "10:45"
-    }
-  ],
+  "cash": 1001.39,
+  "positions": [],
   "trades": [
     {
       "date": "2026-11-10",
@@ -208,6 +200,18 @@
       "qty": 85.638361,
       "price": 5.99,
       "action": "open short"
+    },
+    {
+      "date": "2026-12-04",
+      "time": "15:55",
+      "symbol": "AVAX-USD",
+      "side": "buy",
+      "qty": 85.638361,
+      "price": 5.901,
+      "action": "close short",
+      "gross": 7.62,
+      "costs": 1.17,
+      "pnl": 6.45
     }
   ]
 }
