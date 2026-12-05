@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Slotentdecker – Live-Overlay</title>
+  <link rel="stylesheet" href="overlay.css">
+</head>
+<body>
+  <div class="brand panel silver-border">
+    <img src="https://slotentdecker.com/assets/brand-monochrome.png" alt="">
+    <div><b>SLOTENTDECKER</b><small><span class="live-dot"></span>LIVE</small></div>
+  </div>
+
+  <div class="schutz panel"><span class="age">18+</span><span><strong>Glücksspiel kann süchtig machen.</strong> Hilfe: check-dein-spiel.de</span></div>
+
+  <!-- Klick (in OBS: Rechtsklick auf die Quelle → „Interagieren“) öffnet die Eingabe -->
+  <div class="bilanz panel silver-border">
+    <h3>STREAM-BILANZ</h3>
+    <div class="zeile"><span>Start</span><span class="wert" data-start></span></div>
+    <div class="zeile"><span>Stand</span><span class="wert" data-stand></span></div>
+    <div class="zeile ergebnis"><span>Bilanz</span><span class="wert" data-bilanz></span></div>
+    <p class="hinweis">Gewinne im Stream sind nicht repräsentativ.</p>
+  </div>
+
+  <div class="kamera silver-border"><span class="name">SLOTENTDECKER</span></div>
+
+  <div class="band panel"><span class="label"></span><span class="text"></span></div>
+  <script src="overlay.js"></script>
+</body>
+</html>

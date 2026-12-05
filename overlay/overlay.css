@@ -1,0 +1,76 @@
+/* Slotentdecker OBS-Overlay – Schwarz-Weiß wie slotentdecker.com. Auflösung 1920×1080. */
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap");
+
+:root {
+  --black: #090909;
+  --panel: rgba(12, 12, 12, 0.88);
+  --line: #303030;
+  --white: #fafafa;
+  --muted: #aaa;
+  --silver: linear-gradient(135deg, #ffffff 0%, #c6c6c6 45%, #7a7a7a 100%);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: transparent; }
+body { font-family: "Outfit", Arial, Helvetica, sans-serif; color: var(--white); }
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(6px);
+}
+/* Silberner Rand per Verlaufs-Rahmen */
+.silver-border { position: relative; }
+.silver-border::before {
+  content: ""; position: absolute; inset: -1px; border-radius: inherit; padding: 1.5px;
+  background: var(--silver);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none;
+}
+
+/* ---------- Marke oben links ---------- */
+.brand { position: absolute; top: 32px; left: 36px; display: flex; align-items: center; gap: 16px; padding: 10px 26px 10px 10px; border-radius: 999px; }
+.brand img { width: 72px; height: 72px; border-radius: 50%; display: block; }
+.brand b { font-size: 30px; font-weight: 800; letter-spacing: 3px; background: var(--silver); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.brand small { display: flex; align-items: center; gap: 8px; font-size: 15px; letter-spacing: 3px; color: var(--muted); font-weight: 600; }
+.live-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--white); box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.15); animation: puls 1.6s infinite; }
+@keyframes puls { 50% { opacity: 0.25; } }
+
+/* ---------- Spielerschutz oben rechts ---------- */
+.schutz { position: absolute; top: 44px; right: 36px; display: flex; align-items: center; gap: 14px; padding: 12px 20px; font-size: 17px; color: var(--muted); }
+.age { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; border: 2px solid var(--white); color: var(--white); font-weight: 800; font-size: 16px; }
+.schutz strong { color: var(--white); font-weight: 600; }
+
+/* ---------- Bilanz unten links ---------- */
+.bilanz { position: absolute; left: 36px; bottom: 112px; width: 400px; padding: 20px 24px; cursor: pointer; }
+.bilanz h3 { font-size: 14px; letter-spacing: 3px; color: var(--muted); font-weight: 600; margin-bottom: 12px; }
+.bilanz .zeile { display: flex; justify-content: space-between; font-size: 22px; padding: 6px 0; border-bottom: 1px solid #222; }
+.bilanz .zeile:last-of-type { border: 0; }
+.bilanz .wert { font-weight: 800; font-variant-numeric: tabular-nums; }
+.bilanz .ergebnis .wert { font-size: 30px; }
+.bilanz .negativ { color: #8f8f8f; }
+.bilanz .hinweis { margin-top: 10px; font-size: 12px; color: #666; }
+
+/* ---------- Kamera-Rahmen unten rechts ---------- */
+.kamera { position: absolute; right: 36px; bottom: 112px; width: 480px; height: 300px; border-radius: 16px; }
+.kamera .name { position: absolute; left: 16px; bottom: -18px; padding: 6px 16px; font-size: 16px; font-weight: 800; letter-spacing: 2px; border-radius: 999px; background: var(--white); color: var(--black); }
+
+/* ---------- Laufband unten ---------- */
+.band { position: absolute; left: 36px; right: 36px; bottom: 32px; height: 60px; display: flex; align-items: center; gap: 18px; padding: 0 22px; overflow: hidden; }
+.band .label { flex: none; padding: 6px 14px; border-radius: 8px; background: var(--white); color: var(--black); font-weight: 800; letter-spacing: 2px; font-size: 15px; }
+.band .text { font-size: 22px; font-weight: 600; transition: opacity 0.5s, transform 0.5s; white-space: nowrap; }
+.band .text.weg { opacity: 0; transform: translateY(14px); }
+.band .text em { font-style: normal; color: var(--muted); font-weight: 400; }
+
+/* ---------- Vollbild-Szenen (Start / Pause) ---------- */
+.vollbild { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 35%, #1c1c1c, var(--black) 65%); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.vollbild .logo { width: 260px; height: 260px; border-radius: 50%; box-shadow: 0 0 0 2px #444, 0 0 80px rgba(255, 255, 255, 0.08); animation: schweben 6s ease-in-out infinite; }
+@keyframes schweben { 50% { transform: translateY(-10px); } }
+.vollbild h1 { margin-top: 44px; font-size: 92px; font-weight: 800; letter-spacing: 2px; background: var(--silver); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.vollbild p { margin-top: 10px; font-size: 28px; color: var(--muted); }
+.countdown { margin-top: 34px; font-size: 64px; font-weight: 800; font-variant-numeric: tabular-nums; padding: 10px 40px; border-radius: 16px; }
+.kanaele { display: flex; gap: 18px; margin-top: 48px; }
+.kanaele span { padding: 12px 22px; font-size: 22px; font-weight: 600; border-radius: 12px; }
+.kanaele span i { font-style: normal; color: var(--muted); font-weight: 400; margin-right: 6px; }
