@@ -1,15 +1,7 @@
 {
   "start": 1000.0,
-  "cash": 541.34,
-  "positions": [
-    {
-      "symbol": "BTC-USD",
-      "side": "short",
-      "qty": 0.011248,
-      "entry": 42318.6,
-      "time": "11:15"
-    }
-  ],
+  "cash": 1007.33,
+  "positions": [],
   "trades": [
     {
       "date": "2026-11-10",
@@ -250,6 +242,18 @@
       "qty": 0.011248,
       "price": 42318.6,
       "action": "open short"
+    },
+    {
+      "date": "2026-12-05",
+      "time": "12:00",
+      "symbol": "BTC-USD",
+      "side": "buy",
+      "qty": 0.011248,
+      "price": 43135.67,
+      "action": "close short",
+      "gross": -9.19,
+      "costs": 0.82,
+      "pnl": -10.01
     }
   ]
 }
