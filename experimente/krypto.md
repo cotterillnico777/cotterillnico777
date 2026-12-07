@@ -85,6 +85,7 @@ Werkzeug: `python3 tools/crypto.py scan`, Buchungen in
 | 28 | Fr, 04.12.2026 | 1 (Nachscan 10:45 AVAX Short 2R netto +0,002 / Rückblick +0,436 R; Spanne 5,844–6,028 $, weder Stop noch Ziel, um 15:55 glattgestellt) | +6,45 $ | 1.001,39 $ |
 | 29 | Sa, 05.12.2026 | 2 (AVAX Short 2R netto +0,077 / Rückblick +0,344 R um 9:52, Ziel um 11:15; danach BTC Short 2R +0,057 / +0,066 R um 11:15, Stop um 12:00; Nachscan 12:00 ohne JA) | +5,94 $ | 1.007,33 $ |
 | 30 | So, 06.12.2026 | 0 (9:52 kein Ausbruch; ab 10:15 nur Long-Ausbrüche, alle nach Kosten negativ; bestes Signal um 11:45 BCH Long 2R netto −0,072 / Rückblick −0,154 R) | 0,00 $ | 1.007,33 $ |
+| 31 | Mo, 07.12.2026 | 0 (9:53 kein Ausbruch; um 10:05 Long-Ausbruch aller Coins, nach Kosten alle negativ; bestes Signal um 10:45 BCH Long 2R netto −0,057 / Rückblick −0,024 R, um 11:45 BCH Long 2R −0,120 R) | 0,00 $ | 1.007,33 $ |
 
 ## Trades
 
