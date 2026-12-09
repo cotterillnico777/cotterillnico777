@@ -87,6 +87,7 @@ Werkzeug: `python3 tools/crypto.py scan`, Buchungen in
 | 30 | So, 06.12.2026 | 0 (9:52 kein Ausbruch; ab 10:15 nur Long-Ausbrüche, alle nach Kosten negativ; bestes Signal um 11:45 BCH Long 2R netto −0,072 / Rückblick −0,154 R) | 0,00 $ | 1.007,33 $ |
 | 31 | Mo, 07.12.2026 | 0 (9:53 kein Ausbruch; um 10:05 Long-Ausbruch aller Coins, nach Kosten alle negativ; bestes Signal um 10:45 BCH Long 2R netto −0,057 / Rückblick −0,024 R, um 11:45 BCH Long 2R −0,120 R) | 0,00 $ | 1.007,33 $ |
 | 32 | Di, 08.12.2026 | 1 (ETH Short 2R netto +0,072 / Rückblick +0,206 R um 9:52; erst bis 1.405,80 $ Richtung Ziel, dann Stop um 13:10; Nachscan 13:10 ohne JA) | −10,01 $ | 997,32 $ |
+| 33 | Mi, 09.12.2026 | 0 (um 9:50 Long-Ausbruch aller Coins, nach Kosten alle negativ; bestes Signal um 10:45 ETH Long 2R netto −0,115 / Rückblick −0,060 R; um 11:45 BTC Long 2R −0,192 R, BCH Short −0,302 R) | 0,00 $ | 997,32 $ |
 
 ## Trades
 
